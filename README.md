@@ -61,12 +61,14 @@ Built with a responsive frontend, a Node.js and Express backend, and MongoDB Atl
 
   👉 https://discoverplay.onrender.com/
 </blockquote>
-
 ## 📸 Screenshots
 
 Explore the different pages and features of DiscoverPlay.
 
-\<table>   \<tr>     \<td align="center" width="33%">       \<strong>🏠 Homepage\</strong>\<br>\<br>       \<img src="./images/homepage.png" width="100%" alt="Homepage">     \</td>     \<td align="center" width="33%">       \<strong>🎮 Game Details\</strong>\<br>\<br>       \<img src="./images/game-details.png" width="100%" alt="Game Details">     \</td>     \<td align="center" width="33%">       \<strong>⭐ Similar Games\</strong>\<br>\<br>       \<img src="./images/similar-games.png" width="100%" alt="Wishlist">     \</td>   \</tr>   \<tr>     \<td align="center" width="33%">       \<strong>📚 My Library\</strong>\<br>\<br>       \<img src="./images/library.png" width="100%" alt="My Library">     \</td>     \<td align="center" width="33%">       \<strong>🛠️ Admin\</strong>\<br>\<br>       \<img src="./images/admin.png" width="100%" alt="Admin Dashboard">     \</td>     \<td align="center" width="33%">       \<strong>🔐 Login & Registration\</strong>\<br>\<br>       \<img src="./images/login.png" width="100%" alt="Login">     \</td>   \</tr> \</table>
+\<table>   \<tr>     \<td align="center" width="33%">       \<strong>🏠 Homepage\</strong>\<br>       \<img src="[https://raw.githubusercontent.com/Amangirn/DiscoverPlay/main/images/homepage.png](https://raw.githubusercontent.com/Amangirn/DiscoverPlay/main/images/homepage.png)" width="100%" alt="Homepage">     \</td>     \<td align="center" width="33%">       \<strong>🎮 Game Details\</strong>\<br>       \<img src="[https://raw.githubusercontent.com/Amangirn/DiscoverPlay/main/images/game-details.png](https://raw.githubusercontent.com/Amangirn/DiscoverPlay/main/images/game-details.png)" width="100%" alt="Game Details">     \</td>     \<td align="center" width="33%">       \<strong>⭐ Wishlist\</strong>\<br>       \<img src="[https://raw.githubusercontent.com/Amangirn/DiscoverPlay/main/images/wishlist.png](https://raw.githubusercontent.com/Amangirn/DiscoverPlay/main/images/wishlist.png)" width="100%" alt="Wishlist">     \</td>   \</tr>   \<tr>     \<td align="center" width="33%">       \<strong>📚 My Library\</strong>\<br>       \<img src="[https://raw.githubusercontent.com/Amangirn/DiscoverPlay/main/images/library.png](https://raw.githubusercontent.com/Amangirn/DiscoverPlay/main/images/library.png)" width="100%" alt="My Library">     \</td>     \<td align="center" width="33%">       \<strong>🛠️ Admin\</strong>\<br>       \<img src="[https://raw.githubusercontent.com/Amangirn/DiscoverPlay/main/images/admin.png](https://raw.githubusercontent.com/Amangirn/DiscoverPlay/main/images/admin.png)" width="100%" alt="Admin">     \</td>     \<td align="center" width="33%">       \<strong>🔐 Login\</strong>\<br>       \<img src="[https://raw.githubusercontent.com/Amangirn/DiscoverPlay/main/images/login.png](https://raw.githubusercontent.com/Amangirn/DiscoverPlay/main/images/login.png)" width="100%" alt="Login">     \</td>   \</tr> \</table>
+
+---
+
 
 ---
 
