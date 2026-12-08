@@ -247,11 +247,11 @@
     </section>
     </main>
 
-    <aside
+    <!-- <aside
         class="homepage-ad-sidebar"
         id="homepage-ad-sidebar"
         aria-label="Advertisement sidebar">
-    </aside>
+    </aside> -->
 
 </div>
 
@@ -328,7 +328,7 @@
     <!-- Custom JS -->
     <script src="js/main.js?v=20260815-1"></script>
     <script src="js/support.js?v=20261107-3"></script>
-    <script src="js/demo-ads.js"></script>
+    <!-- <script src="js/demo-ads.js"></script> -->
 </body>
 
 </html>
