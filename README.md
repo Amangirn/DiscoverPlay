@@ -63,10 +63,11 @@ Built with a responsive frontend, a Node.js and Express backend, and MongoDB Atl
 </blockquote>
 
 ---
-
 ## 📸 Screenshots
 
-![DiscoverPlay Homepage](images/homepage.png)
+Explore the different pages and features of DiscoverPlay.
+
+\<table>   \<tr>     \<td align="center" width="33%">       \<strong>🏠 Homepage\</strong>\<br>\<br>       \<img src="./images/homepage.png" width="100%" alt="Homepage">     \</td>     \<td align="center" width="33%">       \<strong>🎮 Game Details\</strong>\<br>\<br>       \<img src="./images/game-details.png" width="100%" alt="Game Details">     \</td>     \<td align="center" width="33%">       \<strong>⭐ Wishlist\</strong>\<br>\<br>       \<img src="./images/wishlist.png" width="100%" alt="Wishlist">     \</td>   \</tr>   \<tr>     \<td align="center">       \<strong>📚 My Library\</strong>\<br>\<br>       \<img src="./images/library.png" width="100%" alt="Library">     \</td>     \<td align="center">       \<strong>🛠️ Admin\</strong>\<br>\<br>       \<img src="./images/admin.png" width="100%" alt="Profile">     \</td>     \<td align="center">       \<strong>🔐 Login & Registration\</strong>\<br>\<br>       \<img src="./images/login.png" width="100%" alt="Login">     \</td>   \</tr>   \</table>
 
 ---
 
