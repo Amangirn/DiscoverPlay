@@ -68,9 +68,7 @@ Built with a responsive frontend, a Node.js and Express backend, and MongoDB Atl
 
 _Add screenshots of your homepage, game details page, and user dashboard here._
 
-<!-- Example:
 ![DiscoverPlay Homepage](screenshots/homepage.png)
--->
 
 ---
 
