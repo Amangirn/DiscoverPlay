@@ -66,7 +66,7 @@ Built with a responsive frontend, a Node.js and Express backend, and MongoDB Atl
 
 ## 📸 Screenshots
 
-![DiscoverPlay Homepage](screenshots/homepage.png)
+![DiscoverPlay Homepage](images/homepage.png)
 
 ---
 
