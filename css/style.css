@@ -1744,7 +1744,7 @@ img:not([src]) {
 .homepage-main {
     min-width: 0;
 }
-
+/* 
 /* Right advertisement sidebar */
 .homepage-ad-sidebar {
     position: sticky;
@@ -1769,4 +1769,4 @@ img:not([src]) {
     .homepage-ad-sidebar {
         display: none;
     }
-}
+} */
